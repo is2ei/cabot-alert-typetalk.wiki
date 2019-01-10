@@ -1,2 +1,3 @@
 - [Cabot - monitor and alert](https://cabotapp.com/)
 - [Writing an Alert Plugin](https://cabotapp.com/dev/writing-alert-plugins.html)
+- [cabotapp/cabot-alert-hipchat](https://github.com/cabotapp/cabot-alert-hipchat)
