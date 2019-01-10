@@ -1,1 +1,2 @@
-[Cabot - monitor and alert](https://cabotapp.com/)  
+- [Cabot - monitor and alert](https://cabotapp.com/)
+- [Writing an Alert Plugin](https://cabotapp.com/dev/writing-alert-plugins.html)
