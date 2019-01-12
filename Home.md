@@ -2,7 +2,7 @@
 - [Cabot - monitor and alert](https://cabotapp.com/)
 - [Writing an Alert Plugin](https://cabotapp.com/dev/writing-alert-plugins.html)
 - [cabotapp/cabot-alert-hipchat](https://github.com/cabotapp/cabot-alert-hipchat)
-- [cabotapp/cabot-alert-hipchat](https://github.com/cabotapp/cabot-alert-hipchat)
+- [ObjectifLibre/cabot-alert-rocketchat](https://github.com/ObjectifLibre/cabot-alert-rocketchat)
 
 ## PyPI
 - [Packaging Python Projects](https://packaging.python.org/tutorials/packaging-projects/)
