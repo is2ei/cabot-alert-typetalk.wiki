@@ -2,6 +2,7 @@
 - [Cabot - monitor and alert](https://cabotapp.com/)
 - [Writing an Alert Plugin](https://cabotapp.com/dev/writing-alert-plugins.html)
 - [cabotapp/cabot-alert-hipchat](https://github.com/cabotapp/cabot-alert-hipchat)
+- [cabotapp/cabot-alert-slack](https://github.com/cabotapp/cabot-alert-slack)
 - [ObjectifLibre/cabot-alert-rocketchat](https://github.com/ObjectifLibre/cabot-alert-rocketchat)
 - [codesyntax/cabot_alert_telegram](https://github.com/codesyntax/cabot_alert_telegram)
 
