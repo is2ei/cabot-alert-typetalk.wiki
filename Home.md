@@ -4,5 +4,6 @@
 - [cabotapp/cabot-alert-hipchat](https://github.com/cabotapp/cabot-alert-hipchat)
 
 ## PyPI
+- [Packaging Python Projects](https://packaging.python.org/tutorials/packaging-projects/)
 - [pypa/sampleproject](https://github.com/pypa/sampleproject)
 - [Pythonで作成したライブラリを、PyPIに公開/アップロードする](https://qiita.com/icoxfog417/items/edba14600323df6bf5e0)
